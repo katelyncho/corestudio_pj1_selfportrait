@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Self-Portrait Merger</title>
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Doto:wght@100..900&family=Foldit:wght@100..900&family=Handjet:wght@100..900&family=Major+Mono+Display&family=Rubik+Pixels&family=Story+Script&family=Wallpoet&display=swap");
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <section class="col">
+        <h2>Art Keywords</h2>
+        <div id="artGrid" class="grid"></div>
+      </section>
+
+      <section class="center">
+        <h2>drop 1 art + 1 non-art keywords</h2>
+        <div id="dropzone" class="dropzone">
+          <div id="slot" class="slot"></div>
+        </div>
+        <button id="mergeBtn">Merge</button>
+        <div id="msg"></div>
+        <h2>Results</h2>
+        <div id="results" class="results"></div>
+      </section>
+
+      <section class="col">
+        <h2>Non-Art Keywords</h2>
+        <div id="nonArtGrid" class="grid"></div>
+      </section>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
