@@ -170,33 +170,63 @@ const nonArtKeywords = [
 ];
 
 const mapping = {
-  "Gaming|Art": "Character Illustration",
-  "Cabinet of Curiosities|Sculpture": "Ancient Artifacts",
+  "Cabinet of Curiosities|Art": "Conceptual Art",
+  "Cabinet of Curiosities|Illustration": "Architecture Illustration",
+  "Cabinet of Curiosities|Sculpture": "Interactive Art",
+  "Cabinet of Curiosities|Paper Art": "Recycled Book",
 
   "House Plants|Interior Design": "Home Decor",
-  "House Plants|Paper Art": "Chinese Lanterns",
-  "House Plants|Environmental Art": "DIY Projects",
+  "House Plants|Environmental Art": "Home Decor",
+  "House Plants|Home Decor": "Interior Design",
+  "House Plants|Art": "Environmental Art",
+  "House Plants|Drawing": "Environmental Art",
 
-  "Korean History|Body Shape Drawing": "Women's Fashion",
-  "Korean History|Tattoo Illustration": "Gothic Dress",
+  "Korean History|Body Shape Drawing": "People Drawing",
+  "Korean History|People Drawing": "Body Shape Drawing",
+  "Korean History|Fashion Design": "Asian Fashion",
+  "Korean History|Women's Fashion": "Character Illustration",
+  "Korean History|Men's Style": "Character Illustration",
+
+  "Education|Digital Art": "Conceptual Art",
+  "Education|Interactive Art": "Contemporary Art",
 
   "Chinese History|Ceramic Art": "Ancient Artifacts",
+  "Chinese History|Product Design": "Ancient Artifacts",
+  "Chinese History|Paper Art": "Chinese Lanterns",
+  "Chinese History|Chinese Lanterns": "Paper Art",
+  "Chinese History|Body Shape Drawing": "People Drawing",
+  "Chinese History|People Drawing": "Body Shape Drawing",
+  "Chinese History|Fashion Design": "Asian Fashion",
+  "Chinese History|Women's Fashion": "Character Illustration",
+  "Chinese History|Men's Style": "Character Illustration",
 
+  "Physical Science|Art": "Conceptual Art",
   "Physical Science|3D Shape": "Digital Art",
   "Physical Science|Contemporary Art": "Interactive Art",
-  "Physical Science|Digital Art": "Conceptual Art",
+  "Physical Science|Product Design": "Interactive Art",
 
   "Art Education|Conceptual Art": "Contemporary Art",
   "Art Education|Interactive Art": "Gaming",
+  "Art Education|Typography": "Graphic Design",
+  "Art Education|Conceptual Art": "Contemporary Art",
+  "Art Education|Graphic Design": "Icon Illustration",
+  "Art Education|Character Illustration": "Anime Drawing",
+  "Art Education|Drawing": "Illustration",
+  "Art Education|Illustration": "Painting Style",
 
-  "Ancient Artifacts|Fashion Design": "Paper Dress",
+  "Ancient Artifacts|Product Design": "Fashion Design",
   "Ancient Artifacts|Illustration": "Tattoo Illustration",
+  "Ancient Artifacts|Fashion Design": "Gothic Dress",
+  "Ancient Artifacts|Women's Fashion": "Gothic Dress",
 
-  "Alchemy|Painting Style": "Environmental Art",
+  "Alchemy|Illustration": "Tattoo Illustration",
+  "Alchemy|Drawing": "Tattoo Illustration",
 
   "Gaming|Character Illustration": "Anime Drawing",
   "Gaming|Architecture Illustration": "Interior Design",
   "Gaming|People Drawing": "Character Illustration",
+  "Gaming|Art": "Character Illustration",
+  "Gaming|Comic Book Genres": "Character Illustration",
 
   "Storage and Organization|Cardboard Art": "Paper Model",
   "Storage and Organization|Paper Model": "Sculpture",
